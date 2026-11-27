@@ -1,7 +1,6 @@
 ---
 layout: default
 ---
-
 # Johnny Rivera
 
 *Finance student and aspiring financial analyst*
@@ -14,7 +13,7 @@ I am a finance student with a strong interest in **financial analysis, data anal
 
 ### California State University San Marcos
 
-**Degree:** Bachelor of Science in Business Administration, Finance  
+**Degree:** Bachelor of Science in Business Administration, Finance
 **Graduation:** May 2026
 
 Relevant coursework includes:
@@ -57,6 +56,21 @@ Created this professional e-portfolio using GitHub Pages, Markdown, and the Mini
 - Applied Markdown formatting to organize professional and academic information.
 
 [Read my complete guide to building this e-portfolio](/portfolio-guide/)
+
+### 3. Inventory Management and Safety Stock Analysis
+
+Completed a collaborative inventory management project as part of OM 620, focusing on data preparation, exploratory analysis, and safety stock calculations using Python and Jupyter Notebook.
+
+- Cleaned and analyzed historical transaction and product metadata.
+- Identified data quality issues, including missing values and unusual transaction records.
+- Analyzed 482 Make-to-Stock (MTS) SKUs to estimate inventory requirements.
+- Calculated safety stock at **75%, 90%, and 95% service levels**.
+- Applied statistical methods to evaluate demand variability and inventory planning.
+- Consolidated two group assignments into a single Jupyter notebook and organized the results in an individual GitHub repository.
+
+**[View OM 620 Project Details](OM620-Inventory-Analysis.md)**
+
+[View GitHub Repository](https://github.com/johnnydrivera/OM620Assignments)
 
 ## Skills
 
