@@ -1,8 +1,3 @@
-
----
-layout: default
-title: OM 620 — Inventory Management and Safety Stock Analysis
----
 # OM 620 — Inventory Management and Safety Stock Analysis
 
 ## Project Overview
@@ -30,7 +25,7 @@ The second assignment focused on estimating safety stock requirements for Make-t
 
 Using Python, the group calculated descriptive statistics and estimated safety stock at **75%, 90%, and 95% service levels**.
 
-### Key Findings
+### Key Finding
 
 The analysis included **482 unique MTS SKUs**.
 
